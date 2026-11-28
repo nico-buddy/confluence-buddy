@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+downloads/
+
+# Local credentials and private config
+.env
+.env.*
+cfb.config.json
+cfb.config.local.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local artifacts and logs
+*.log
+*.jsonl
+.cfb-write-test-*
+.workbuddy-ai/

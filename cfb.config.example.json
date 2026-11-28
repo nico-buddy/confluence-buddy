@@ -1,0 +1,20 @@
+{
+  "baseUrl": "http://confluence.example.com:8090",
+  "username": "your.name",
+  "passwordEnv": "CFB_PASSWORD",
+  "allowInsecureHttp": true,
+  "spaces": ["DEV", "DOCS"],
+  "timeoutMs": 30000,
+  "download": {
+    "dir": "./downloads",
+    "maxBytes": 52428800
+  },
+  "output": {
+    "format": "auto",
+    "maxColWidth": 60
+  },
+  "audit": {
+    "enabled": false,
+    "path": ""
+  }
+}
