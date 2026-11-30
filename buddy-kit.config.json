@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "confluence-query",
+  "version_string": "0.1.0",
+  "description": "只读 Confluence Data Center / Server 查询 CLI（cfb）与路由 playbook",
+  "cli": {
+    "bin": "cfb",
+    "path": ".",
+    "bundle": "dist/cfb"
+  },
+  "playbook": {
+    "skill": "confluence-query-playbook",
+    "base": "skills/base"
+  },
+  "targets": [
+    "workbuddy",
+    "claude-code",
+    "cursor",
+    "agent-plugin"
+  ]
+}

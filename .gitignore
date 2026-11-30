@@ -18,3 +18,7 @@ cfb.config.local.json
 *.jsonl
 .cfb-write-test-*
 .workbuddy-ai/
+
+# 本地验证归档（不提交）
+dist-archived-*/
+dist-old-*/
